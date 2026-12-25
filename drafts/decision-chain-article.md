@@ -1,83 +1,89 @@
-# Your AI Doesn't Have a Model Problem. It Has a Decision Problem.
+# Six Steps Between a Signal and an Outcome: Where Does Your AI Stall?
 
-*DRAFT. Not published. Personal views only; they do not represent my employer.*
+*DRAFT v2. Not published. Personal views only; they do not represent my employer.*
 
 ![The Decision Chain](decision-chain.gif)
 
-I sit in a lot of AI conversations with enterprise leaders. Almost every one starts the same way: *which model should we use?*
+A growing number of people are saying that enterprise AI isn't a model problem, it's a decision problem. I agree with them, and I'm glad the conversation is happening.
 
-It's a fair question. It's just rarely the one that decides whether the project works.
+But agreeing isn't enough. If the problem is the decision, the useful question is: **where, exactly, does it break?**
 
-Here's what I see instead. The model is impressive in the demo. The data is mostly there. And six months later, nothing about how the business actually decides things has changed. The AI produced an answer, and nobody knew what to do with it.
+I've spent my career on the data side of this: architecture, models, the platforms that feed finance, supply chain and marketing decisions across retail, wireless and publishing. What I've noticed is that AI efforts rarely fail everywhere. They stall at one specific point. And the point is different from one industry to the next.
 
-That's not a model problem. That's a decision problem.
-
-So let me walk you through the way I think about it. I call it **the Decision Chain**. Follow the arrow in the diagram above. There are six steps, and I'd like you to hold on to them, because by the end you'll be able to spot where your own AI effort is stuck.
+So here's the way I walk through it. I call it **the Decision Chain**. Follow the arrow in the diagram above. Six steps, and one loop.
 
 ## 1. Signal
 
-Every decision starts with something that happens: demand shifts, a supplier slips, a customer behaves differently, a price moves.
+Every decision starts with something that happens: demand moves, a supplier slips, a customer behaves differently.
 
-Most AI projects skip this step. They start with "what can the model do?" instead of "what event are we trying to respond to?" If you can't name the signal, you don't have a decision yet. You have a technology looking for a job.
+Many AI efforts begin with "what can the model do?" instead of "what event are we responding to?" If you can't name the signal, you don't yet have a decision. You have a technology looking for a job.
 
 ## 2. Evidence
 
-Now the signal needs context. What does the business already know about it, and can it trust that?
+The signal needs context the business can trust.
 
-This is where data architecture matters, and it's where I've spent most of my career. But notice the point: the goal isn't "more data." The goal is *trusted* data combined with business context. A clean dataset that nobody trusts won't change a decision.
+This is the step I know best. And my experience is that it's where more projects stall than anywhere else. [YOU: add one short, anonymized example from your data-architecture work, such as a decision that couldn't move because two teams trusted different numbers. No customer names or internal figures.]
+
+The goal isn't more data. It's data that people believe enough to act on.
 
 ## 3. Alternatives
 
-This is where AI earns its place. Given the signal and the evidence, what are the options?
+This is where AI earns its place: given the signal and the evidence, what are the options?
 
-A good system doesn't hand you one answer. It gives you a few, with the trade-offs visible. That's the difference between a tool that tells you what to do and one that helps you decide.
+A good system doesn't hand over one answer. It shows a few, with the trade-offs visible. That's the difference between a tool that tells you what to do and one that helps you decide.
 
 ## 4. Approval
 
-This is the step I'd ask you to look at twice, because it's the one most diagrams leave out.
+This is the step I'd ask you to look at twice, because many diagrams leave it out.
 
-Someone with the right authority has to say yes. Human oversight and governance aren't a brake on AI. They are what makes it safe to use at scale. When approval is designed in, people trust the system and use it. When it's missing, one bad recommendation is enough to shut the whole thing down.
+Someone with the right authority has to say yes. Human oversight isn't a brake on AI. It's what makes it safe to use at scale. When approval is designed in, people trust the system and use it. When it's missing, a single bad recommendation can shut everything down.
 
 ## 5. Action
 
-Approved decisions have to land inside the real business process: the order system, the planning tool, the workflow people already use.
+An approved decision has to land inside the real business process: the planning tool, the order system, the workflow people already use.
 
-If the recommendation lives in a dashboard and someone has to re-type it somewhere else, you've lost the value. The distance between "decided" and "done" is where most of the value leaks out.
+If the recommendation lives in a dashboard and somebody has to re-type it elsewhere, the value leaks out right there.
 
 ## 6. Outcome
 
-Finally, did it work? Measured in business terms, not model accuracy.
+Did it work, measured in business terms rather than model accuracy?
 
-And this is the part I care about most, so look at the loop at the bottom of the diagram. The outcome flows *back* to the signal. Every decision teaches the next one. The organizations that get this right don't just deploy AI. They get a little better at deciding every cycle.
+Now look at the loop at the bottom of the diagram. The outcome flows back to the signal. Every decision teaches the next one. That loop is what turns a one-time project into a capability.
 
-## What changes when you see it this way
+## Same chain, different weak link
 
-Walk the chain once with a real use case and you'll usually find the same thing I do: the model sits in step 3, one box out of six. The projects that stall are almost always stuck somewhere else, with no clear signal, untrusted evidence, no approval path, or no connection to the process.
+Here's the part I rarely see discussed. The chain is the same everywhere, but the industry decides which step is hardest.
 
-Three things follow from that:
+- **Retail:** Signals are fast and plentiful (demand, price, promotions). The hard part is usually **Action**: getting a pricing or promotion decision into stores and systems in time to matter.
+- **Supply chain:** The challenge is typically **Evidence**. Data comes from many partners, and trust and timing decide everything.
+- **Financial services:** **Approval** dominates. Governance isn't optional, so the system has to be designed around it.
 
-- **Start with the decision, then choose the model.** Not the other way around.
-- **Optimize across the chain, not inside one box.** A brilliant step 3 can't rescue a broken step 5.
-- **Design the loop on day one.** If outcomes don't feed back, you've built a one-time answer, not a capability.
+That's why I call this *Industry-Led* AI Decisioning. The framework is generic. The weak link comes from the business, not the technology. These are patterns I've seen, not rules, so test them against your own experience.
 
-## Where this matters most
+## What this means in practice
 
-This isn't abstract. In retail, it's pricing and promotion decisions. In supply chain, it's rebalancing inventory when a signal changes. In financial services, it's approvals where governance isn't optional. The industry changes the signal, the evidence and the approval rules. That's why I call this *industry-led*: the chain is the same, but the details come from the business, not the technology.
+- **Find your weak link first.** Walk one real use case through the six steps before choosing a model.
+- **Don't polish step 3 while step 5 is broken.** A brilliant recommendation can't rescue a broken handoff.
+- **Design the loop on day one.** If outcomes don't feed back, you've built a one-time answer.
+
+I'm not the first to connect AI and decision-making, and others have written good frameworks for decision intelligence. My contribution here is a plain way to walk it, and the industry lens that shows where it stalls.
 
 ## A question for you
 
 Think about one AI initiative you know well. Walk it through the six steps.
 
-**Which step breaks first?**
+**Where does it stall?**
 
-I'd genuinely like to hear. In my experience, most people answer within a few seconds, and it's rarely step 3.
+I'd genuinely like to hear. In my experience, people answer within seconds, and it's rarely step 3.
 
 ---
 
 *Subba Rao Juturi writes about Industry-Led AI Decisioning. These are personal views and do not represent those of my employer. No customer or confidential information is included.*
 
 <!-- Publishing notes (delete before publishing):
-- LinkedIn first line: "Your AI doesn't have a model problem. It has a decision problem."
-- Attach decision-chain.gif to the post; link the full article / newsletter edition.
-- Keep customer names and internal figures out. Get any required Microsoft review before posting.
+- Fill in the [YOU: ...] anecdote with something real and anonymized, or remove that sentence.
+- LinkedIn first line: "Your AI doesn't have a model problem. It has a decision problem. But where, exactly?"
+- Attach decision-chain.gif; put the article link in the first comment.
+- Confirm Microsoft approval/review before posting (see earlier checklist).
+- Before publishing, re-read the competing pieces (Farooqui, Brown, Decision Intelligence Architecture v1, SCOPE) so the wording stays distinct.
 -->
