@@ -1,5 +1,5 @@
 // Replace with your OAuth Web client ID from Google Cloud Console.
-const GOOGLE_CLIENT_ID = "REPLACE_WITH_YOUR_CLIENT_ID.apps.googleusercontent.com";
+const GOOGLE_CLIENT_ID = "343782696021-adfu052l14jsr8itjkshbcrpolhcs1gi.apps.googleusercontent.com";
 const OWNER_EMAIL = "subbarao25@gmail.com";
 
 let projects = [];
