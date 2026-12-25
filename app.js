@@ -18,6 +18,9 @@ async function load() {
 
 function render() {
   const pub = projects.filter(p => p.status !== "Draft");
+  const hasPub = pub.length > 0;
+  document.getElementById("work").hidden = !hasPub;
+  document.getElementById("nav-work").hidden = !hasPub;
   document.getElementById("projects").innerHTML = pub.map(p => `
     <div class="card"><h3>${esc(p.title)}</h3><p>${esc(p.desc)}</p>
     ${safeUrl(p.url) ? `<a href="${esc(safeUrl(p.url))}" target="_blank" rel="noopener">Open</a>` : ""}</div>`).join("") || "<p>Nothing published yet.</p>";
