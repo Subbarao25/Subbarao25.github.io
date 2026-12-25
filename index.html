@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Subba Juturi | subbajuturi.ai</title>
+  <meta name="description" content="Personal site of Subba Juturi: work, projects and writing on data and AI.">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://accounts.google.com/gsi/client" async defer></script>
+</head>
+<body>
+  <header>
+    <h1>subbajuturi<span>.ai</span></h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#links">Links</a>
+      <span id="auth">
+        <div id="g_signin"></div>
+        <span id="who" hidden></span>
+        <button id="signout" hidden>Sign out</button>
+      </span>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>About</h2>
+      <p>Hi, I'm Subba. I work on data and AI solutions. This site shares what I'm building and learning.</p>
+    </section>
+
+    <section id="work">
+      <h2>Work</h2>
+      <div id="projects" class="grid"></div>
+    </section>
+
+    <section id="links">
+      <h2>Links</h2>
+      <p><a href="https://github.com/Subbarao25">GitHub</a></p>
+    </section>
+
+    <section id="manage" hidden>
+      <h2>Manage (owner only)</h2>
+      <form id="form">
+        <input id="f-title" placeholder="Title" required>
+        <input id="f-url" placeholder="Link (optional)">
+        <textarea id="f-desc" placeholder="Description" required></textarea>
+        <select id="f-status"><option>Public</option><option>Draft</option></select>
+        <button type="submit">Add / update</button>
+      </form>
+      <ul id="admin-list"></ul>
+      <button id="export">Download projects.json</button>
+      <p class="note">Download the file, replace <code>data/projects.json</code> in the repo and commit to publish. Drafts are hidden from visitors only after you publish this file with them excluded; do not put private content here.</p>
+    </section>
+  </main>
+
+  <footer>&copy; <span id="yr"></span> Subba Juturi</footer>
+  <script src="app.js"></script>
+</body>
+</html>
